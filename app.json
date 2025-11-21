@@ -22,6 +22,9 @@
       },
       "edgeToEdgeEnabled": true
     },
+     "plugins": [
+      "expo-router"
+    ],
     "web": {
       "favicon": "./assets/favicon.png"
     }

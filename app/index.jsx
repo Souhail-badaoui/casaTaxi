@@ -1,9 +1,6 @@
-import { View, Text } from 'react-native';
-
-export default function App() {
+import WelcomeScreen from "../component/WelcomeScreen";
+export default function Index() {
     return (
-        <View>
-            <Text>Welcome to Taxi App!</Text>
-        </View>
+      <WelcomeScreen />
     )
 }   
